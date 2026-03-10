@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="container p-5 sign-section" >
+        <form>
+    <div class="mb-3">
+        <label for="exampleInputEmail1" class="form-label">Email address</label>
+        <input type="email" class="mail form-control w-50" id="exampleInputEmail1" aria-describedby="emailHelp">
+        <div id="emailHelp" class="form-text w-50">We'll never share your email with anyone else.</div>
+    </div>
+    <div class="mb-3">
+        <label for="exampleInputPassword1" class="form-label ">Password</label>
+        <input type="password" class="pass form-control w-50" id="exampleInputPassword1">
+    </div>
+    <div class="mb-3 form-check">
+        <label class=" " for="exampleCheck1">you have only three attempts</label>
+    </div>
+    <button type="submit" class="submit btn btn-primary">Submit</button>
+    </form>
+  </div>
+
+<div class="question-num-section p-5 m " style="display: none;">
+    <h2 class="mb-4">What is the numebr of questions you want?</h2>
+    <select class="form-select w-25" aria-label="Default select example">
+      <option selected>Open this select menu</option>
+        
+      <option value="3">three</option>
+      <option value="4">four</option>
+      <option value="5">five</option>
+      <option value="6">six</option>
+    </select>
+        <button type="submit" class=" btn btn-primary mt-3 " id="num-button">Submit</button>
+
+</div>
+
+
+ <div class="quiz p-5" style="display: none;">
+    <h2>Question number: <span class="current">1</span></h2>
+    <p class="ques_text"></p>  
+    
+    <div class="mb-3">
+      <label for="user-answer" class="form-label">Enter your answer:</label>
+      <input type="number" id="user-answer" class="form-control w-25" placeholder="0">
+    </div>
+
+    <button id="check-answer" class="btn btn-success">Submit Answer</button>
+  </div>
+
+  <div class="result-section p-5 text-center" style="display: none;">
+      <h1 class="display-4">Quiz Finished!</h1>
+      <h2 class="result-text"></h2>
+      <button onclick="location.reload()" class="btn btn-outline-primary mt-3">Try Again</button>
+  </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
